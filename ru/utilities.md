@@ -16,8 +16,6 @@
 
 <iframe width="979" height="615" src="https://www.youtube.com/embed/kd5l1NZzbiE?si=Xw_qO37eniBPmu1o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
----
-
 Упаковщик игровых архивов: `BASH` скрипт, компилирующий `Lua` скрипты в формат `LuaC` и упаковывающий игровые архивы самописной утилитой `AssetCompressor`, в будущем эти функции войдут в состав редактора игрового мира.
 
 ![AssetCompressor Screenshot](images/AssetCompressor.png)
