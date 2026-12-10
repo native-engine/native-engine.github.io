@@ -14,7 +14,7 @@
 
 Свои игровые редакторы я разрабатываю с целью замены одной программой множества сторонних программ, утилит и плагинов, чтобы, например, в одном редакторе игровых объектов можно было предельно оптимизировать модели, настраивать их материалы, коллизии, шарниры и скелеты, а также делать презентационные рендеры новых моделей для их публикации в интернете. Даже для сборки Windows-иконок я использую [самописную утилиту](https://nativeengine.itch.io/icon-builder), которая собирает их из набора PNG-файлов Linux-иконки. Точно также я предельно оптимизирую под себя возможности и удобство интерфейса данных редакторов.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/kd5l1NZzbiE?si=Xw_qO37eniBPmu1o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="979" height="615" src="https://www.youtube.com/embed/kd5l1NZzbiE?si=Xw_qO37eniBPmu1o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ---
 
