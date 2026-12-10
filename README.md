@@ -16,7 +16,7 @@ I'm developing the «Native Engine» for my future 3D Action, RPG, and Quest pro
 
 The «Native Engine» game engine and the various projects built upon it are being developed by balancing my own requirements with what is technically feasible. Initially, the engine will feature a static scene with a high-quality PBR (physically based rendering) system, along with physics and sound; later, interactive elements, animation, and potentially video playback will be added. As my game development skills evolve, I plan to incorporate features such as cloth and destruction physics, characters, and much more. Since I am a fan of high-quality, narrative-driven games, this engine will not include multiplayer, modding support, or downloadable content (DLC). The primary focus in game development will be on achieving a highly cinematic experience and a compelling, novel-quality story.
 
----
+<iframe width="979" height="615" src="https://www.youtube.com/embed/liFyTTtrUjA?si=LDWXTnLwpVvcgQJG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Currently, the engine runtime is being ported from `WinAPI` and `X11` to the `SDL` library and from the `OpenGL` graphics API to `Vulkan` GAPI, while the game object editor is being ported from `GTK` to `Qt`, also transitioning from `OpenGL` graphics API to `Vulkan` GAPI. In the future, the plan is to transition from the original `GLSL` shaders to either `HLSL` or `Slang`.
 
