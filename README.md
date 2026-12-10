@@ -18,7 +18,7 @@ The «Native Engine» game engine and the various projects built upon it are bei
 
 <iframe width="979" height="554" src="https://www.youtube.com/embed/liFyTTtrUjA?si=LDWXTnLwpVvcgQJG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <br />
-Currently, the engine runtime is being ported from `WinAPI` and `X11` to the `SDL` library and from the `OpenGL` graphics API to `Vulkan` GAPI, while the game object editor is being ported from `GTK` to `Qt`, also transitioning from `OpenGL` graphics API to `Vulkan` GAPI. In the future, the plan is to transition from the original `GLSL` shaders to either `HLSL` or `Slang`.
+Currently, the engine runtime is being ported from `WinAPI` and `X11` to the `SDL` library and from the `OpenGL` graphics API to `Vulkan` GAPI, while the game object editor is being ported from `GTK` to `Qt`, also transitioning from `OpenGL` graphics API to `Vulkan` GAPI.
 
 ---
 
