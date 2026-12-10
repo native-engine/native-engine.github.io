@@ -16,8 +16,6 @@ I develop my own game editors with the goal of replacing a multitude of third-pa
 
 <iframe width="979" height="615" src="https://www.youtube.com/embed/kd5l1NZzbiE?si=Xw_qO37eniBPmu1o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
----
-
 Game archive packager: A `BASH` script that compiles `Lua` scripts into `LuaC` format and packs game archives using a custom-built utility called `AssetCompressor`; in the future, these functions will be integrated into the game world editor.
 
 ![AssetCompressor Screenshot](images/AssetCompressor.png)
