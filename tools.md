@@ -75,7 +75,7 @@ Tools •
 ---
 
 * Scripting language: [Lua](https://www.lua.org/download.html)
-* Loading / saving settings: [inifile-cpp](https://github.com/Rookfighter/inifile-cpp)
+* Loading and saving settings: [inifile-cpp](https://github.com/Rookfighter/inifile-cpp)
 * Compression of game archives: [ZXC](https://libzxc.org/)
 
 ---
