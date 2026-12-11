@@ -47,7 +47,7 @@ Tools •
 ## AUXILIARY UTILITIES
 
 * Publishing: [PDF Mix Tool](https://www.scarpetta.eu/pdfmixtool/) + [PDFsam Basic](https://pdfsam.org/) *
-* Working with fonts: [Font Manager](https://github.com/FontManager/font-manager) + [Gucharmap](https://github.com/GNOME/gucharmap)
+* Working with fonts: [Font Manager](https://github.com/FontManager/font-manager) + [KCharSelect](https://apps.kde.org/ru/kcharselect/)
 * Organization of references: [PureRef](https://www.pureref.com/)
 * Music composition: Windows plugins wrapper [Yabridge](https://github.com/robbert-vdh/yabridge)
 * Software containers: [AppImage](https://appimage.org/) for Linux and [Inno Setup](https://jrsoftware.org/isdl.php) for Windows
