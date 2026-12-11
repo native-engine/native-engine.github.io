@@ -75,13 +75,13 @@
 ---
 
 * Скриптовый язык: [Lua](https://www.lua.org/download.html)
-* Загрузка-сохранение настроек: [inifile-cpp](https://github.com/Rookfighter/inifile-cpp)
+* Загрузка и сохранение настроек: [inifile-cpp](https://github.com/Rookfighter/inifile-cpp)
 * Компрессия игровых архивов: [ZXC](https://libzxc.org/)
 
 ---
 
 * Импорт-экспорт и оптимизация моделей: [cglTF](https://github.com/jkuhlmann/cgltf) + [Draco mesh](https://github.com/google/draco) + [Mesh optimizer](https://github.com/zeux/meshoptimizer)
-* Импорт-экспорт изображений: [stb](https://github.com/nothings/stb) (JPEG, PNG, BMP, TGA, GIF, PSD, HDR, PIC и PNM)
+* Импорт и экспорт изображений: [stb](https://github.com/nothings/stb) (JPEG, PNG, BMP, TGA, GIF, PSD, HDR, PIC и PNM)
 * Блочная компрессия текстурных карт: [NVIDIA Texture Tools SDK](https://developer.nvidia.com/gpu-accelerated-texture-compression)
 
 ---
