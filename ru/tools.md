@@ -47,7 +47,7 @@
 ## ВСПОМОГАТЕЛЬНЫЕ УТИЛИТЫ
 
 * Издательство: [PDF Mix Tool](https://www.scarpetta.eu/pdfmixtool/) + [PDFsam Basic](https://pdfsam.org/) *
-* Работа со шрифтами: [Font Manager](https://github.com/FontManager/font-manager) + [Gucharmap](https://github.com/GNOME/gucharmap)
+* Работа со шрифтами: [Font Manager](https://github.com/FontManager/font-manager) + [KCharSelect](https://apps.kde.org/ru/kcharselect/)
 * Организации референсов: [PureRef](https://www.pureref.com/)
 * Написание музыки: обёртка Windows-плагинов [Yabridge](https://github.com/robbert-vdh/yabridge)
 * Контейнеры для ПО: [AppImage](https://appimage.org/) для ОС Linux и [Inno Setup](https://jrsoftware.org/isdl.php) для ОС Windows
