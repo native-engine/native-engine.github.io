@@ -38,6 +38,7 @@
 
 * Среда разработки и RAD-редактор: [Qt](https://www.qt.io/)
 * Компиляторы: [GCC](https://gcc.gnu.org/) и [Crosstool-NG](https://crosstool-ng.github.io/) для актуальной и старых версий ОС Linux и [MinGW-w64](https://www.mingw-w64.org/) для ОС Windows
+* Редактор веб-страниц для GitHub Pages: [Zettlr](https://zettlr.com/)
 
 ![Native Engine Banner](images/Kdenlive.png)
 
