@@ -38,6 +38,7 @@ Tools •
 
 * Development environment and RAD editor: [Qt](https://www.qt.io/)
 * Compilers: [GCC](https://gcc.gnu.org/) and [Crosstool-NG](https://crosstool-ng.github.io/) for current and older versions of the Linux OS, and [MinGW-w64](https://www.mingw-w64.org/) for the Windows OS
+* Web pages editor for GitHub Pages: [Zettlr](https://zettlr.com/)
 
 ![Native Engine Banner](images/Kdenlive.png)
 
